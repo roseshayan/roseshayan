@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118" role="img" aria-label="Connect Footer">
+  <defs>
+    <linearGradient id="ftr-light-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8F7FD" />
+      <stop offset="50%" stop-color="#F7F5FD" />
+      <stop offset="100%" stop-color="#F8F7FD" />
+    </linearGradient>
+    <linearGradient id="ftr-light-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0" />
+      <stop offset="28%" stop-color="#7C3AED" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#0891B2" stop-opacity="0.9" />
+      <stop offset="72%" stop-color="#7C3AED" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="116" rx="18" fill="url(#ftr-light-bg)" stroke="#DDD6FE" stroke-width="1.2" />
+  <line x1="60" y1="2" x2="1140" y2="2" stroke="url(#ftr-light-line)" stroke-width="1.6" />
+
+  <!-- Subtle symmetric circuit lines -->
+  <path d="M 80 59 L 250 59 L 270 42 L 320 42" fill="none" stroke="#7C3AED" stroke-width="1.1" opacity="0.35" />
+  <path d="M 1120 59 L 950 59 L 930 42 L 880 42" fill="none" stroke="#0891B2" stroke-width="1.1" opacity="0.35" />
+  <circle cx="320" cy="42" r="2.8" fill="#7C3AED" opacity="0.7" />
+  <circle cx="880" cy="42" r="2.8" fill="#0891B2" opacity="0.7" />
+
+  <text x="600.0" y="52" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A" letter-spacing="-0.2">
+    Let’s build something <tspan fill="#8B5CF6">sharp</tspan>, <tspan fill="#0891B2">fast</tspan> &amp; <tspan fill="#8B5CF6">memorable</tspan>.
+  </text>
+  <text x="600.0" y="82" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" fill="#64748B">
+    SudoShayanNA · devshayan.ir · Auto-synced via GitHub Actions (2026-12-29 12:28 UTC)
+  </text>
+</svg>
